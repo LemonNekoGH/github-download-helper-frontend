@@ -1,5 +1,8 @@
 # frontend
 
+> [!WARNING]
+> This project has been archived since 2026-12-10. Try [WJQSERVER-STUDIO/ghproxy](https://github.com/WJQSERVER-STUDIO/ghproxy) or [hunshcn/gh-proxy](https://github.com/hunshcn/gh-proxy) instead!
+
 ## Project setup
 ```
 npm install
